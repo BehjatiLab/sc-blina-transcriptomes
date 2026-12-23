@@ -20,3 +20,15 @@ This repository contains the code for:
   at CpG and promoter level by beta-binomial regression, and integration with
   transcriptional data (Figure 3e, Extended Data Figure 7,
   Supplementary Tables 8–9)
+
+  Please go to methods of paper for remaining analyses, which used widely available tools, including CNMF v1.7.0,
+  Regulon analysis wtih SCENIC and Module scoring against MSigDB hallmark gene sets and cureated MHC gene sets
+  (see gene lists in Supplementary Table 3)
+
+  Processed and raw gene expression counts are openly available on CELLxGENE
+
+  Raw sequencing data are under controlled access at the European
+  Genome-phenome Archive (accession codes in the manuscript Data availability
+  statement). Access requests are reviewed by the relevant Data Access
+  Committee.
+
